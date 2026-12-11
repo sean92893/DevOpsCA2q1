@@ -1,0 +1,553 @@
+    1  cd x00208685
+    2  cd X00208685
+    3  ls
+    4  cd ..
+    5  git clone git@github.com:pearse1104/CA1-SOFTWARE.git
+    6  ls
+    7  cd CA1-SOFTWARE
+    8  ls
+    9  bash user-setup.sh
+   10  ls
+   11  cat.txt
+   12  cat user.txt
+   13  cd ..
+   14  git clone git@github.com:sean92893/devopsCA1sw.git
+   15  ls
+   16  cd devopsCA1sw
+   17  git pull CA1-SOFTWARE
+   18  cd ..
+   19  ls
+   20  cd X00208685
+   21  ls
+   22  bash user-setup.txt
+   23  cd ..
+   24  ls
+   25  cd CA1-SOFTWARE
+   26  ls
+   27  cd ..
+   28  cd devopsCA1sw
+   29  git add user-setup.sh
+   30  cd ..
+   31  ls
+   32  cd CA1-SOFTWARE
+   33  git clone git@github.com:sean92893/devopsCA1sw.git
+   34  ls devopsCA1sw.git
+   35  ls devopsCA1sw
+   36  cd devopsCA1sw
+   37  git add. user-setup.sh
+   38  git add user-setup.sh
+   39  git help
+   40  git fetch origin CA1-SOFTWARE
+   41  git pull origin CA1-SOFTWARE
+   42  cd ..
+   43  ls
+   44  cat user-setup.sh
+   45  cat user.txt
+   46  cd devopsCA1sw
+   47  nano user.txt
+   48  cat user.txt
+   49  nano user.txt
+   50  ls
+   51  nano user-setup.sh
+   52  echo $USER>user.txt
+   53  nano user-setup.sh
+   54  cat user-setup.sh
+   55  nano user-setup.sh
+   56  ls
+   57  cat user.txt
+   58  git add .
+   59  git commit -m "committing user-setup.sh and user.txt"
+   60  git push
+   61  cd ..
+   62  ls
+   63  cd X00208685
+   64  nano user-setup.sh
+   65  bash user-setup.sh
+   66  ls
+   67  cat user.txt
+   68  git checkout myCA1branch
+   69  ls
+   70  git branch
+   71  git checkout myCA1branch
+   72  git checkout -b myCA1branch
+   73  git pull origin main
+   74  ls
+   75  nano user.txt
+   76  git add user.txt
+   77  git commit -m "version2"
+   78  git push origin myCA1branch
+   79  history > history.txt
+   80  ls
+   81  git checkout main
+   82  ls
+   83  git add history.txt
+   84  git commit -m "history.txt file"
+   85  git push origin main
+   86  git push
+   87  git checkout myCA1branch
+   88  git add history.txt
+   89  ls
+   90  history > history.txt
+   91  ls
+   92  git add history.txt
+   93  git commit -m "history.txt"
+   94  git push origin myCA1branch
+   95  docker run --name redis-tutorial -p 6379:6379 -d redis:latest
+   96  docker exec -it redis-tutorial redis-cli
+   97  docker pull cassandra:latest
+   98  docker network create cassandra
+   99  docker run --rm -d --name cassandra --hostname cassandra --network cassandra cassandra
+  100  CREATE KEYSPACE IF NOT EXISTS store WITH REPLICATION = { 'class' : 'SimpleStrategy', 'replication_factor' : '1' };
+  101  CREATE KEYSPACE IF NOT EXISTS store WITH REPLICATION =
+  102  { 'class' : 'SimpleStrategy',; 'replication_factor' : '1'; };
+  103  docker run --name cassandra-lab -p 9042:9042 -d cassandra:latest
+  104  docker exec -it cassandra-lab cqlsh
+  105  docker ps
+  106  ocker run --name cassandra-lab -p 9042:9042 -d cassandra:latest
+  107  docker run --name cassandra-lab -p 9042:9042 -d cassandra:latest
+  108  docker exec -it cassandra-lab cqlsh
+  109  mongosh "mongodb+srv://hotelbookingcluster.ulkzdqf.mongodb.net/" --apiVersion 1 --username <db_username> --password ltMAZKHnkLiHKZMC
+  110  https://downloads.mongodb.com/compass/mongosh-2.14.3-x64.msi
+  111  mongosh "mongodb+srv://hotelbookingcluster.ulkzdqf.mongodb.net/" --apiVersion 1 --username <db_username> --password ltMAZKHnkLiHKZMC
+  112  sudo dpkg -i DEB_PACKAGE
+  113  curl icanhazip.com
+  114  mongosh "mongodb+srv://hotelbookingcluster.ulkzdqf.mongodb.net/" --apiVersion 1 --username seanqrmoran_db_user
+  115  curl.icanhazip.com
+  116  curl icanhazip.com
+  117  ls
+  118  curl icanhazip.com
+  119  gh auth status
+  120  kai cenat with the bros
+  121  gh auth login
+  122  kai cenat with da bros
+  123  gh status
+  124  kai cenat with the bros
+  125  gh status
+  126  gh auth login
+  127  gh auth status
+  128  gh status
+  129  gh api user --jq '.login'
+  130  gh repo create lab9 --public --clone
+  131  git branch -M main
+  132  ls
+  133  cd lab9
+  134  git branch -M main
+  135  git branch
+  136  git status
+  137  gh reppo
+  138  gh repo view
+  139  gh repo view --json name,visibility
+  140  gh label create EPIC --color 7057FF --description "Large development task"
+  141  gh label list
+  142  gh issue create --title "dolab9" --body "Complete the guthubs action lab" --lable EPIC
+  143  gh issue create --title "dolab9" --body "Complete the guthubs action lab" --label EPIC
+  144  gh issue create --title "create validate-data script" --body "Create a Bash script to validate a name and mobile number" --label "enhancement" --assignee "@me"
+  145  gh issue create --title "create yaml test script" --body "Create a GitHub Actions workflow to automatically test the validation script" --label "enhancement" --assignee "@me"
+  146  gh issue list
+  147  nano validate-data.sh
+  148  chmod +x validate-data.sh
+  149  ./validate-data.sh "Sean Moran" "0871234567"
+  150  ./validate-data.sh "ABCDEFGHIJKLMNOPQRSTUVWXYZ" "0871234567"
+  151  gh sttaus
+  152  gh status
+  153  gh auth status
+  154  ls
+  155  kai cneat with da bros
+  156  gh auth login
+  157  gh api user --jq '.login' 
+  158  gh repo create lab9(test) --public --clone
+  159  gh repo create lab9-TEST  --public --clone
+  160  cd lab9-TEST
+  161  gh label create EPIC
+  162  gh issue create dolab9
+  163  cd lab9-TEST
+  164  gh status
+  165  gh auth status
+  166  gh label list
+  167  gh issue create --title "do lab9" --label EPIC --body "issue for EPIC lab 9"
+  168  gh status
+  169  gh auth status
+  170  cd lab9-TEST
+  171  gh label list
+  172  gh issue create --title "create-validate data script" do lab9" --label enchancemnt --assinge @me --body "Validate name and mobile length"
+  173  gh status
+  174  gh issue create --title "create validate-data script" --body "Create a bash script to validate a name and mobile" --label "enhancement" --assignee "@me"
+  175  gh status
+  176  gh issue create --title "create yaml test script" --body "Create a GitHub Actions workflow to automatically test the validation script" --label "enhancement" --assignee "@me"
+  177  gh status
+  178  gh issue list
+  179  nano validate-data.sh
+  180  chmod +x validate-data.sh
+  181  ./validate-data.sh "Sean Moran" "0852424643"
+  182  ./validate-data.sh "ABCDEFGHIJKLMNOPQRSTUVWXYZ" "0852424643"
+  183  ./validate-data.sh "Sean Moran" "0897388283763338383"
+  184  mkdir -p .github/workflows
+  185  ls
+  186  nano .github/workflows/basictests.yml
+  187  ls -la
+  188  ls -la .github/workflows
+  189  ls
+  190  cd workflows
+  191  cd github
+  192  cd .github
+  193  cd workflows
+  194  ls
+  195  cd ..
+  196  ls
+  197  git branch
+  198  git status
+  199  git add .
+  200  git commit -m "Create validation script and Github actions workflow"
+  201  git push -u origin main
+  202  git push -u origin master
+  203  git branch -m master main
+  204  git push -u origin main
+  205  cd lab9-TEST
+  206  gh run list
+  207  gh run view --log
+  208  gh issue close 2
+  209  gh issue close 3
+  210  gh issue close 1
+  211  gh issue list --state closed
+  212  gh issue create --title "create project view" --body "Create a lab9 project with Label, Title and Assignee columns" --label "enhancement" --assignee "@me"
+  213  gh auth refresh -s projects
+  214  gh auth refresh -s project
+  215  gh project create --owner "@me" --title "lab9"
+  216  clear
+  217  git status
+  218  gh project list --owner "@me"
+  219  gh project 3 --owner "@me" --repo lab9
+  220  gh project link 3 --owner "@me" --repo lab9-TEST
+  221  gh project link 3 --repo lab9-TEST
+  222  sean92893=&(gh api user --jq '.login')
+  223  gh project item-add 3 --owner "@me" --url "https://github.com/$sean92893/lab9/issues/1" 
+  224  gh project item-add 3 --owner "@me" --url "https://github.com/$sean92893/lab9-TEST/issues/1" 
+  225  gh project item-add 3 --owner "@me" --url "https://github.com/sean92893/lab9-TEST/issues/1" 
+  226  gh project item-add 3 --owner "@me" --url "https://github.com/sean92893/lab9-TEST/issues/2" 
+  227  gh project item-add 3 --owner "@me" --url "https://github.com/sean92893/lab9-TEST/issues/3" 
+  228  gh project item-add 3 --owner "@me" --url "https://github.com/sean92893/lab9-TEST/issues/4" 
+  229  gh issue close 4
+  230  gh issue create --title "create test branch" --body "Create a test branch, increase maximum name length to 20 and configure GitHub Actions for both branches" --label "enhancement" --assignee "@me"
+  231  gh project item-add 3 --owner "@me" --url "https://github.com/sean92893/lab9-TEST/issues/5"
+  232  git checkout main
+  233  git pull origin main
+  234  git checkout -b test
+  235  git branch
+  236  nano data-validate.sh
+  237  ls
+  238  nano validate-data.sh
+  239  ./validate-data.sh "ABCDEFGHIJKLMNOPQR" "0871234567"
+  240  git add validate-data.sh
+  241  git commit -m "Changed max length from 15 to 20"
+  242  git push origin -u test
+  243  git status
+  244  git branch
+  245  cat .github/workflows/basictests.yml
+  246  gh run list
+  247  gh run list --branch test
+  248  git branch -a
+  249  cd ..
+  250  docker --version
+  251  docker ps
+  252  ls
+  253  tar xvf doc.tar
+  254  cd docker-bash
+  255  ls
+  256  cat dockerfile
+  257  cat hellow.sh
+  258  docker build -t bash
+  259  docker built -t bash .
+  260  docker build -t bash .
+  261  docker run -t bash
+  262  cd ..
+  263  cd docker-your-bash
+  264  ls
+  265  cat urhellow.sh
+  266  nano dockerfile
+  267  ls
+  268  cat dockerfile
+  269  docker build -t ur-bash .
+  270  docker run -t ur-bash
+  271  docker images
+  272  cd ..
+  273  ls
+  274  cd docker-py2test
+  275  ls
+  276  cat dockerfile
+  277  cat ./docker-py2test/dockerfile
+  278  ls
+  279  cat main.py
+  280  docker build -t py2test .
+  281  docker run -t py2test
+  282  cd ..
+  283  cd docker-py3test
+  284  ls
+  285  cat main.py
+  286  nano dockerfile
+  287  docker built -t py3test .
+  288  docker build -t py3test .
+  289  docker run -t py3test
+  290  docker ps -a
+  291  docker images
+  292  cd ..
+  293  docker ps
+  294  docker run -it --name debian-lab debian bash
+  295  docker ps
+  296  docker ps -a
+  297  docker start ubuntu-lab
+  298  ifconfig
+  299  gh auth status
+  300  gh repo clone sean92893/lab11
+  301  ls
+  302  cd lab11
+  303  git branch
+  304  nano index.html
+  305  cat index.html
+  306  mkdir -p .github/workflows
+  307  cd github
+  308  ls
+  309  cd github/workflows
+  310  cd .github
+  311  cd workflows
+  312  nano cicd.yml
+  313  cd ..
+  314  git status
+  315  git add .
+  316  git commit -m "cicd v1"
+  317  cd .github
+  318  ls
+  319  git status
+  320  cd workflows
+  321  ls
+  322  git status
+  323  cd ..
+  324  gh auth status
+  325  cd lab11
+  326  ls
+  327  ls -a
+  328  pwd
+  329  cd .github
+  330  cd workflows
+  331  ls
+  332  pwd
+  333  cd ..
+  334  ls -la .github/workflows
+  335  git branch
+  336  git status
+  337  git log --oneline 5
+  338  git log --oneline -5
+  339  git ls-files
+  340  ls -la
+  341  ls -la .github/workflows
+  342  git status
+  343  git add .
+  344  git commit -m "cicd v1"
+  345  git push origin main
+  346  cd ~/lab11
+  347  nano .github/workflows/cicd.yml
+  348  git add .github/workflows/cicd.yml
+  349  git commit -m "cicd v1 deployment fix"
+  350  git push origin main
+  351  git commit -m "cicd v1 deployment fix"
+  352  git push origin main
+  353  cat .github/workflows/cicd.yml
+  354  git status
+  355  git diff
+  356  git add .github/workflows/cicd.yml
+  357  git commit -m "cicd v1 deployment fix"
+  358  git log --oneline -5
+  359  pwd
+  360  git status
+  361  git log --oneline -5
+  362  cat .github/workflows/cicd.yml
+  363  cd lab11
+  364  nano .github/workflows/cicd.yml
+  365  cat .github/workflows/cicd.yml
+  366  git add .github/workflows/cicd.yml
+  367  git commit -m "Fix missing artifact upload"
+  368  git push origin main
+  369  git log --oneline -8
+  370  git remote -v
+  371  gh run list --limit 8
+  372  git status
+  373  gh auth status
+  374  gh repo clone sean92893/lab11-TEST
+  375  cd lab11-TEST
+  376  git branch
+  377  nano index.html
+  378  cat index.html
+  379  mkdir -p .github/workflows
+  380  nano .github/workflows/cicd.yml
+  381  git status
+  382  git add .
+  383  git cimmit -m "cicd v1"
+  384  git commit -m "cicd v1"
+  385  git push origin main
+  386  gh run list
+  387  gh run watch
+  388  nano index.html
+  389  git add index.html
+  390  git commit -m "error in html file"
+  391  git push origin main
+  392  nano index.html
+  393  git branch
+  394  nano index.html
+  395  git add index.html
+  396  git commit -m "cicd v3"
+  397  git push origin main
+  398  nano .github/workflows/bash-ci.yml
+  399  find . -type f -name '*.sh' -exec shellcheck {} +
+  400  nano .github/workflows/cicd.yml
+  401  git add .github/workflows/cicd.yml
+  402  git add .github/workflows/bash-ci.yml
+  403  git commit m "Separate HTML and bash workflows"
+  404  git commit -m "Separate HTML and bash workflows"
+  405  git push origin main
+  406  nano hello.sh
+  407  git add hello.sh
+  408  git commit -m "bash file v1"
+  409  git push origin main
+  410  nano hello.sh
+  411  bash hello.sh Sean
+  412  nano hello.sh
+  413  bash hello.sh Sean
+  414  bash hello.sh
+  415  git add hello.sh
+  416  git commit -m "bash file v2"
+  417  git push origin main
+  418  nano index.htl
+  419  nano index.html
+  420  git add index.html
+  421  git commit -m "html file update"
+  422  git push origin main
+  423  nano hello.sh
+  424  nano index.html
+  425  git status
+  426  git add index.html hello.sh
+  427  git commit -m "edit both test"
+  428  git push origin main
+  429  la -la
+  430  gh run view --log-failed
+  431  cd ..
+  432  ls
+  433  gh repo create lab9-TEST2 --public --clone
+  434  cd lab9TEST
+  435  cd lab9-TEST2
+  436  git branch -M main
+  437  git branch
+  438  git status
+  439  gh label create EPIC --color 7057ff --description "Large development task"
+  440  gh issue create --title "do lab9" --body "Complete the Github Action Lab" --label "EPIC"
+  441  gh issue create --title create validate-data script" --body "Create a bash script to validate a name and mobile number" --label "enhancement" --assignee "@me"
+  442  gh issue create --title create "validate-data script" --body "Create a bash script to validate a name and mobile number" --label "enhancement" --assignee "@me"
+  443  gh issue create --title "create validate-data script" --body "Create a Bash script to validate a name and mobile number" --label "enhancement" --assignee "@me"
+  444  gh issue create --title "create yaml test script" --body "Create a GitHub Actions workflow to automatically test the validation script" --label "enhancement" --assignee "@me"
+  445  gh issue list
+  446  nano validate-data.sh
+  447  chmod +x validate-data.sh
+  448  ./validate-data.sh "Sean Moran" "0852424643"
+  449  ./validate-data.sh "Yeah my name is gucci mane" "0852424643"
+  450  ./validate-data.sh "Sean Moran" "3898237874892374" 
+  451  mkdir -p .github/workflows
+  452  nano .github/workflows/basictests.yml
+  453  git add .
+  454  git commit -m "Create validation script and Github Actions workflow"
+  455  git push origin main
+  456  gh issue close 2
+  457  gh issue close 3
+  458  gh issue close 1
+  459  gh issue create --title "create project view" --body "create a lab9 project with label, title and assignee columns" --label "enhancement" --assignee "@me"
+  460  gh auth refresh -s project
+  461  gh project create --title "lab9" --owner "@me"
+  462  gh project list --owner "@me"
+  463  gh project link 4 --repo lab9-TEST2
+  464  sean92893=$(gh api user --jq '.login')
+  465  gh project item-add 4 --owner "@me" --url "https://github.com/sean92893/lab9-TEST2/issues/1"
+  466  gh project item-add 4 --owner "@me" --url "https://github.com/sean92893/lab9-TEST2/issues/2"
+  467  gh project item-add 4 --owner "@me" --url "https://github.com/sean92893/lab9-TEST2/issues/3"
+  468  gh project item-add 4 --owner "@me" --url "https://github.com/sean92893/lab9-TEST2/issues/4"
+  469  gh issue close 4
+  470  gh issue create --title "create test branch"--body "Create a test branch" --label "enhancement" --assignee "@me"
+  471  gh issue create --title "create test branch" --body "Create a test branch" --label "enhancement" --assignee "@me"
+  472  gh project item-add 4 --owner "@me" --url "https://github.com/sean92893/lab9-TEST2/issues/5"
+  473  git checkout main
+  474  git pull origin main
+  475  git checkout -b test
+  476  git branch
+  477  nano validate-data.sh
+  478  ./validate-data.sh "1234567890123456" "0852424643"
+  479  ./validate-data.sh "12345678901234567890" "0852424643"
+  480  ./validate-data.sh "123456789012345678901" "0852424643"
+  481  git add validate-data.sh
+  482  git branch
+  483  git commit -m "changed max name length from 15 to 20"
+  484  git push -u origin test
+  485  nano .github/workflows/basitest.yml
+  486  nano .github/workflows/basictests.yml
+  487  git add .github/workflows/basictests.yml
+  488  git commit -m "Enable Github Actions on main and test branches"
+  489  git push origin test
+  490  git branch
+  491  history > history.txt
+  492  nano history.txt
+  493  git add history.txt
+  494  git commit -m "Add lab9 command history"
+  495  git push origin test
+  496  git checkout main
+  497  git pull origin main
+  498  git merge test
+  499  git push origin main
+  500  gh issue close 5
+  501  ls
+  502  mkdir ca2
+  503  cd ca2
+  504  git clone git@github.com:pearse1104/devopsCA2q1.git
+  505  cd devopsCA2q1
+  506  ls
+  507  cd ..
+  508  git clone https://github.com/sean92893/DevOpsCA2q1.git
+  509  ls
+  510  cd ca2
+  511  cd DevOpsCA2q1
+  512  cd devopsCA2q1
+  513  ls
+  514  cat cicd.yml
+  515  on:
+  516  cd ..
+  517  ls
+  518  cd DevOpsCA2q1
+  519  git status
+  520  nano cicd.yml
+  521  ls
+  522  cd ..
+  523  cd ca2
+  524  ls
+  525  cd devopsCA2q1
+  526  ls
+  527  cat index.html
+  528  d ..
+  529  cd ..
+  530  cd DevOpsCA2q1
+  531  nano index.html
+  532  git status
+  533  nano cicd.yml
+  534  nano index.html
+  535  mkdir -p .github/workflow
+  536  git help
+  537  mkdir -p .github/workflows
+  538  ls
+  539  pwd
+  540  ls -la
+  541  mv index.html .github/workflows
+  542  cd .github/workflows
+  543  cd ..
+  544  mv cicd.yml .github/workflows
+  545  cd .github/workflows
+  546  ls
+  547  cd ..
+  548  ls
+  549  git add .
+  550  git commit -m "created workflows and pushed index.html and cicd.yml"
+  551  git push -u origin main
+  552  whoami > Me.txt
+  553  history > History.txt
