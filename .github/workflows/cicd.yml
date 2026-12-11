@@ -2,7 +2,7 @@ on:
   push:
     branches: [ main ]
     paths:
-      - '**/*.html' # Only triggers if an HTML file is added or modified
+      - '**/*.htm' # Only triggers if an HTML file is added or modified
 
 permissions:
   contents: read
@@ -22,7 +22,7 @@ jobs:
           root: .
 
   cd-deploy:
-    needs: ci-html
+    needs: ci-htm
     if: github.ref == 'refs/heads/main' && github.event_name == 'push'
     runs-on: ubuntu-latest
     environment:
